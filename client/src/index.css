@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cosmos-950: #0a0e1a;
+  --color-cosmos-900: #0f1529;
+  --color-cosmos-800: #161d38;
+  --color-cosmos-700: #1e274a;
+  --color-cosmos-600: #2a3560;
+  --color-cosmos-500: #3d4d7a;
+  --color-cosmos-400: #5a6d9a;
+  --color-cosmos-300: #8494b8;
+  --color-cosmos-200: #b0bdd6;
+  --color-cosmos-100: #d8dfed;
+
+  --color-glow-green: #34d399;
+  --color-glow-red: #f87171;
+  --color-glow-blue: #60a5fa;
+  --color-glow-amber: #fbbf24;
+  --color-glow-purple: #a78bfa;
+}
+
+body {
+  background-color: var(--color-cosmos-950);
+  color: var(--color-cosmos-100);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.5s ease-out forwards;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 1.8s ease-in-out infinite;
+}
