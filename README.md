@@ -1,3 +1,4 @@
+Cursor Meetup Mar 25
 # Life Paths — AI Scenario Branching Tool
 
 An AI-powered scenario planning tool that lets you explore branching futures visually. Describe your current situation, and the app generates plausible future scenarios that branch into an explorable tree of possibilities.
