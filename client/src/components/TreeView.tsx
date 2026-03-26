@@ -95,8 +95,6 @@ export default function TreeView() {
   const hoveredNodeId = useTreeStore((s) => s.hoveredNodeId);
   const setSelectedNode = useTreeStore((s) => s.setSelectedNode);
   const setHoveredNode = useTreeStore((s) => s.setHoveredNode);
-  const expandNode = useTreeStore((s) => s.expandNode);
-  const collapseNode = useTreeStore((s) => s.collapseNode);
   const getAncestors = useTreeStore((s) => s.getAncestors);
   const getDescendantCount = useTreeStore((s) => s.getDescendantCount);
 
@@ -280,11 +278,6 @@ export default function TreeView() {
 
     allNodes
       .on("click", (_event, d) => {
-        if (d.node.isExpanded) {
-          collapseNode(d.node.id);
-        } else if (d.node.depth < 5 && !d.node.isLoading) {
-          expandNode(d.node.id);
-        }
         setSelectedNode(d.node.id);
       })
       .on("mouseenter", (_event, d) => setHoveredNode(d.node.id))
@@ -395,8 +388,6 @@ export default function TreeView() {
     root,
     selectedNodeId,
     hoveredNodeId,
-    expandNode,
-    collapseNode,
     setSelectedNode,
     setHoveredNode,
     getHighlightedPath,
